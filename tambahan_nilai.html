@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Moshe Wenzly Hansen</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border:1px solid #ccc;
+}
+
+h1{
+    text-align:center;
+}
+
+h2{
+    text-align:center;
+    border-top:2px solid black;
+    border-bottom:2px solid black;
+    padding:5px;
+}
+
+.info, .profil{
+    text-align:center;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>MOSHE WENZLY HANSEN</h1>
+
+    <p class="info">
+        Kalideres, Jakarta, Indonesia, 11840
+    </p>
+
+    <p class="profil">
+        Saya adalah pemula dalam belajar coding dan mulai belajar setelah masuk
+        SMK Cinta Kasih Tzu Chi. Bidang yang saya kuasai adalah CSS dasar,
+        terutama dalam desain warna dan tata letak.
+    </p>
+
+    <h2>PENDIDIKAN</h2>
+
+    <p><b>SMK Cinta Kasih Tzu Chi</b><br>
+    Jurusan Rekayasa Perangkat Lunak</p>
+
+    <p><b>SMP Kasih Kemuliaan</b></p>
+
+    <h2>PENGALAMAN</h2>
+
+    <ul>
+        <li>Event Gereja - Penyambut Jemaat</li>
+    </ul>
+
+    <h2>SERTIFIKAT</h2>
+
+    <ul>
+        <li>Juara 2 Lomba EcoBrain - SMK Cinta Kasih Tzu Chi</li>
+    </ul>
+
+    <h2>PENGHARGAAN</h2>
+
+    <ul>
+        <li>Belum ada penghargaan.</li>
+    </ul>
+
+    <h2>KEAHLIAN</h2>
+
+    <ul>
+        <li>CSS Dasar</li>
+        <li>Desain Warna</li>
+        <li>Tata Letak Dasar</li>
+        <li>Mengoperasikan Komputer dan Handphone</li>
+    </ul>
+
+    <button onclick="showMessage()">Klik Saya</button>
+    <p id="pesan"></p>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("pesan").innerHTML =
+    "Halo, saya Moshe Wenzly Hansen dan sedang belajar CSS dasar!";
+}
+</script>
+
+</body>
+</html>
